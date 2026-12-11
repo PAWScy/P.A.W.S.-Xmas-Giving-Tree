@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>P.A.W.S Xmas Giving Tree</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:#0d2a4d;
+color:white;
+}
+
+#tree{
+position:relative;
+width:600px;
+height:800px;
+margin:auto;
+background-image:url("https://images.unsplash.com/photo-1512389142860-9c449e58a543");
+background-size:cover;
+}
+
+.bauble{
+position:absolute;
+width:40px;
+height:40px;
+border-radius:50%;
+background:red;
+cursor:pointer;
+}
+
+</style>
+</head>
+<body>
+
+<h1>🎄 P.A.W.S Xmas Giving Tree</h1>
+
+<h2 id="total">€0 Raised</h2>
+
+<div id="tree"></div>
+
+<br>
+
+<form id="donateForm">
+
+<input
+id="name"
+placeholder="Your name">
+
+<br><br>
+
+<input
+id="dedication"
+placeholder="Dedication">
+
+<br><br>
+
+<button type="submit">
+Buy a Bauble (€5)
+</button>
+
+</form>
+
+</body>
+</html>
+
