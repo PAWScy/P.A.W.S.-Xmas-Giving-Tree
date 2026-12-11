@@ -63,6 +63,13 @@ Buy a Bauble (€5)
 
 </form>
 
+const supabase =
+window.supabase.createClient(
+'https://ujcyjfuwblpktupoveha.supabase.co',
+'sb_publishable_Q-LsnLVrjjikZYeq-f0L3g_2QPdFKv5'
+);
+
+
 </body>
 </html>
 
